@@ -3,9 +3,12 @@
 |----------|:-------------:
 | NPC      |  Alexander og Andreas
 | SceneManager | Alexander
-| Items    | right-aligned
+| Items    | Esben
 | Inventory | right-aligned
 | Inventory | right-aligned
+| GameState | Alexander & Esben
+| newReactorState | Esben 
+| WinState | Esben
 
 
 # Rapport
