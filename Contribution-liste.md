@@ -1,0 +1,21 @@
+# Kode
+| Område   |   Medlemmer   
+|----------|:-------------:
+| NPC      |  Alexander og Andreas
+| SceneManager | Alexander
+| Items    | right-aligned
+| Inventory | right-aligned
+| Inventory | right-aligned
+
+# Rapport
+| Område   |   Medlemmer   
+|----------|:-------------:
+| Metode | Esben
+| Krav      | Kevin
+| Commands | Esben
+| World & Space| Alexander
+| Grafiske elementer via AI| Anders
+| JavaFX| Thien og Andreas
+| Inventory | Andreas
+| NPC      |  Alexander
+| Scene Graph | Alexander
