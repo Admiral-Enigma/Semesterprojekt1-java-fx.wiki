@@ -7,6 +7,7 @@
 | Inventory | right-aligned
 | Inventory | right-aligned
 
+
 # Rapport
 | Område   |   Medlemmer   
 |----------|:-------------:
