@@ -1,7 +1,7 @@
 # Kode
 | Område   |   Medlemmer   
 |----------|:-------------:
-| NPC      |  Alexander og Andreas
+| NPC      |  Alexander, Andreas og Anders
 | SceneManager | Alexander
 | Items    | Esben, Anders
 | Inventory | right-aligned
