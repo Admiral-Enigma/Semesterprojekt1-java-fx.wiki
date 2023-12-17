@@ -3,7 +3,7 @@
 |----------|:-------------:
 | NPC      |  Alexander og Andreas
 | SceneManager | Alexander
-| Items    | Esben, Anders Anders
+| Items    | Esben, Anders
 | Inventory | right-aligned
 | Inventory | right-aligned
 | GameState | Alexander & Esben
