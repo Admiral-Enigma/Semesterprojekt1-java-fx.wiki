@@ -12,7 +12,6 @@
 | Fukushima| Kevin, Andreas
 | ThoriumMine| Andreas, Anders
 | Airstrip | Thien
-| Airstrip | Thien
 | Start| Alexander
 | OutsidePowerplant | Esben
 | PowerPlantLobby| Esben, Anders
