@@ -3,11 +3,11 @@
 |----------|:-------------:
 | NPC      |  Alexander og Andreas
 | SceneManager | Alexander
-| Items    | Esben
+| Items    | Esben, Anders Anders
 | Inventory | right-aligned
 | Inventory | right-aligned
 | GameState | Alexander & Esben
-| newReactorState | Esben 
+| newReactorState | Esben, Anders
 | WinState | Esben
 
 
@@ -23,3 +23,4 @@
 | Inventory | Andreas
 | NPC      |  Alexander
 | Scene Graph | Alexander
+| Iterationer | Anders
