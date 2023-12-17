@@ -4,8 +4,7 @@
 | NPC      |  Alexander, Andreas og Anders
 | SceneManager | Alexander
 | Items    | Esben, Anders
-| Inventory | right-aligned
-| Inventory | right-aligned
+| Inventory | Fælles
 | GameState | Alexander & Esben
 | newReactorState | Esben, Anders
 | WinState | Esben
