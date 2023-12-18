@@ -2,8 +2,8 @@
 | Område   |   Medlemmer   
 |----------|:-------------:
 | NPC      |  Alexander, Andreas og Anders
-| NPC  Fukushima    | Kevin
-| NPC   Pripyat   | Kevin
+| NPC tilføjelse Fukushima    | Kevin
+| NPC  tilføjelse Pripyat   | Kevin
 | SceneManager | Alexander
 | Items    | Esben, Anders
 | Items Generator   | Kevin
