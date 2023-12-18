@@ -8,7 +8,7 @@
 | GameState | Alexander, Esben
 | newReactorState | Esben, Anders
 | WinState | Esben
-| Pripyat | Thien
+| Pripyat | Thien, Kevin
 | Fukushima| Kevin, Andreas
 | ThoriumMine| Andreas, Anders
 | Airstrip | Thien
