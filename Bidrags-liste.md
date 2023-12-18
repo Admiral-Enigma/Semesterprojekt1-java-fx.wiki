@@ -2,8 +2,12 @@
 | Område   |   Medlemmer   
 |----------|:-------------:
 | NPC      |  Alexander, Andreas og Anders
+| NPC  Fukushima    | Kevin
+| NPC   Pripyat   | Kevin
 | SceneManager | Alexander
 | Items    | Esben, Anders
+| Items Generator   | Kevin
+| Items Kulkraftværkskedel   | Kevin
 | Inventory | Fælles
 | GameState | Alexander, Esben
 | newReactorState | Esben, Anders
